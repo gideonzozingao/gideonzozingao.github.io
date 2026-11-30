@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gideon Zozingao — Software Engineering Leader, Port Moresby</title>
-<meta name="description" content="Gideon Zozingao: Team Leader of Digital Products Development at NASFUND, founder of Zuqongtech, Laravel/PHP engineer in Papua New Guinea.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gideon Zozingao — Software Development Lead, Port Moresby</title>
+<meta name="description" content="Gideon Zozingao: Team Leader, Digital Products Development at NASFUND. Full-stack engineer working in Laravel, Symfony and Spring Boot, based in Port Moresby, Papua New Guinea.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -30,12 +30,12 @@ h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;margin:0;line-height:1.15}
 aside{background:var(--navy);color:var(--on-navy);padding:48px 32px;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:28px;overflow:auto}
 aside h1{font-size:34px;font-weight:700;letter-spacing:-.01em}
 .role{color:var(--on-navy-muted);margin:10px 0 0;font-size:15.5px}
-.badge{border-left:3px solid var(--gold);padding-left:12px;font-size:14.5px;color:var(--on-navy-muted)}
-aside nav ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
-aside nav a{display:block;padding:6px 0;text-decoration:none;color:var(--on-navy-muted);font-weight:500}
+.badge{border-left:3px solid var(--gold);padding-left:12px;font-size:14.5px;color:var(--on-navy-muted);margin:0}
+aside nav ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+aside nav a{display:block;padding:5px 0;text-decoration:none;color:var(--on-navy-muted);font-weight:500}
 aside nav a:hover{color:#fff}
 .links{margin-top:auto;display:grid;gap:8px;font-size:15px}
-.links a{color:var(--on-navy);text-underline-offset:4px}
+.links a{color:var(--on-navy);text-underline-offset:4px;overflow-wrap:anywhere}
 #theme{align-self:flex-start;background:none;border:1px solid var(--navy2);color:var(--on-navy);border-radius:6px;padding:6px 12px;font:inherit;font-size:14px;cursor:pointer}
 #theme:hover{border-color:var(--gold)}
 
@@ -55,13 +55,18 @@ h2{font-size:28px;margin-bottom:24px;padding-bottom:10px;border-bottom:2px solid
 .org{color:var(--gold);font-weight:600;margin:4px 0 10px}
 .job ul{margin:0;padding-left:18px;max-width:40em}
 .job li{margin-bottom:6px}
+.job p.note{margin:0;color:var(--muted);max-width:40em}
+.employer{font:600 15px Inter,system-ui,sans-serif;color:var(--muted);margin:8px 0 4px}
 
 .projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:22px;display:flex;flex-direction:column;gap:8px}
+.card.feature{border-left:3px solid var(--gold)}
 .card h3{font-size:19px}
 .card p{margin:0;color:var(--muted);font-size:15.5px}
+.card .date{color:var(--gold);font-weight:600;font-size:14px}
 .tags{margin-top:auto;padding-top:8px;font-size:13.5px;color:var(--muted)}
 .card a{font-weight:600;font-size:15px;text-underline-offset:4px;text-decoration-color:var(--gold)}
+.sub{font-size:20px;margin:36px 0 16px}
 
 .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
 .skills h3{font-size:17px;margin-bottom:10px}
@@ -88,14 +93,15 @@ footer{color:var(--muted);font-size:14px}
   <aside>
     <div>
       <h1>Gideon Zozingao</h1>
-      <p class="role">Team Leader, Digital Products Development<br>NASFUND · Port Moresby, Papua New Guinea</p>
+      <p class="role">Software Development Lead and full-stack engineer<br>Team Leader, Digital Products Development, NASFUND<br>Port Moresby, Papua New Guinea</p>
     </div>
-    <p class="badge">Founder of Zuqongtech. Maintainer of Laravel Anvil and Laravel Kronos.</p>
+    <p class="badge">Laravel, Symfony and Spring Boot. Maintainer of Laravel Anvil and Laravel Kronos.</p>
     <nav aria-label="Sections">
       <ul>
         <li><a href="#summary">Summary</a></li>
         <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
+        <li><a href="#key-projects">Key projects</a></li>
+        <li><a href="#open-source">Open source</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#education">Education</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -104,7 +110,7 @@ footer{color:var(--muted);font-size:14px}
     <div class="links">
       <a href="https://github.com/gideonzozingao">GitHub</a>
       <a href="https://www.linkedin.com/in/gideon-zozingao-83aa511a6/">LinkedIn</a>
-      <a href="mailto:you@example.com">you@example.com</a><!-- TODO: your email -->
+      <a href="mailto:gideongzozingao@gmail.com">gideongzozingao@gmail.com</a>
     </div>
     <button id="theme" type="button" aria-label="Toggle dark mode">Switch theme</button>
   </aside>
@@ -112,69 +118,168 @@ footer{color:var(--muted);font-size:14px}
   <main>
     <section id="summary">
       <h2>Summary</h2>
-      <p class="summary">Software engineering leader with deep Laravel and PHP expertise, building enterprise systems and digital products for Papua New Guinea. I lead a team of backend, mobile and frontend developers at NASFUND, and run Zuqongtech, a software consultancy in Port Moresby.</p>
-      <p class="summary">I also publish reusable open-source tooling for the Laravel ecosystem and take part in the PNG tech community.</p>
+      <p class="summary">Full-stack developer and technical leader with over three years of experience building scalable web applications, APIs and digital platforms. I now lead Digital Products Development at NASFUND, the National Superannuation Fund of Papua New Guinea.</p>
+      <p class="summary">My core stack is PHP (Laravel, Symfony) and Java (Spring Boot), with React.js and Next.js on the front end. I design secure, multi-tenant, event-driven systems, deploy them on AWS ECS/Fargate and Linux, and direct Agile delivery while mentoring developers.</p>
       <div class="stats">
-        <div class="stat"><b>Laravel / PHP</b><span>Primary expertise</span></div>
-        <div class="stat"><b>Full-stack team lead</b><span>Backend, mobile, React</span></div>
-        <div class="stat"><b>Open source</b><span>Laravel Anvil, Kronos</span></div>
+        <div class="stat"><b>Laravel · Symfony · Spring Boot</b><span>Primary expertise</span></div>
+        <div class="stat"><b>Multi-tenant, event-driven</b><span>Architecture focus</span></div>
+        <div class="stat"><b>AWS ECS/Fargate</b><span>Containerised delivery and CI/CD</span></div>
       </div>
     </section>
 
     <section id="experience">
       <h2>Experience</h2>
-      <!-- TODO: add exact dates from LinkedIn in each .when -->
+
       <div class="job">
-        <div class="when">Dates here</div>
+        <div class="when">May 2026 – Present</div>
         <div>
           <h3>Team Leader, Digital Products Development</h3>
-          <p class="org">NASFUND — National Superannuation Fund of PNG</p>
+          <p class="org">NASFUND, Port Moresby</p>
           <ul>
-            <li>Lead Laravel backend, mobile and React frontend developers delivering digital products for members and employers.</li>
-            <li>Set engineering standards across delivery, security and software supply chain practices.</li>
-            <li>Own architecture and delivery of the employer portal, member maintenance and member self-service products.</li>
+            <li>Lead the Digital Platforms Program, driving NASFUND’s digital transformation strategy and delivery roadmap.</li>
+            <li>Direct the design and build of the Employers Portal, a multi-tenant Laravel platform with event-driven processing (queues, domain events) and Next.js front-end components, deployed on AWS ECS Fargate.</li>
+            <li>Own architecture decisions for multi-tenant access control, scalability and security across the digital platforms estate.</li>
+            <li>Lead and mentor a development team, directing Agile delivery from planning through production release.</li>
           </ul>
         </div>
       </div>
+
       <div class="job">
-        <div class="when">Dates here</div>
+        <div class="when">Jul 2025 – Apr 2026</div>
         <div>
-          <h3>Founder and Lead Consultant</h3>
-          <p class="org">Zuqongtech — Port Moresby</p>
+          <h3>Senior Software Engineer</h3>
+          <p class="org">Vodafone PNG, Consumer Applications &amp; Value-Added Services</p>
           <ul>
-            <li>Software consultancy specialising in Laravel and PHP, with WordPress, React/Next.js and AWS as supporting capabilities.</li>
-            <li>Builds client systems and reusable open-source packages.</li>
+            <li>Designed, deployed and supported enterprise applications powering high-traffic, nationwide telecom operations.</li>
+            <li>Led performance optimisation and scaling initiatives to keep services reliable during peak subscriber activity and national campaigns.</li>
+            <li>Built secure, high-throughput API integrations with third-party financial systems, messaging gateways and core VAS platforms.</li>
+            <li>Optimised the SIM Registration Platform for resilience, fast processing and high uptime during mass onboarding and regulatory compliance drives.</li>
+            <li>Primary liaison with VAS vendors (USSD platform, SMSC and other mission-critical infrastructure) for escalations and joint troubleshooting.</li>
+            <li>Managed major upgrades, configuration changes and critical patches alongside network, core and vendor engineering teams.</li>
+            <li>Mentored junior developers through code reviews, pair programming and technical workshops.</li>
           </ul>
         </div>
       </div>
+
       <div class="job">
-        <div class="when">Dates here</div>
+        <div class="when">Apr 2024 – Jul 2025</div>
         <div>
-          <h3>Senior Applications Developer</h3>
-          <p class="org">Vodafone PNG</p>
+          <h3>DevOps Engineer</h3>
+          <p class="org">Vodafone PNG, Consumer Applications &amp; Value-Added Services</p>
           <ul>
-            <li>Developed and maintained applications for a national mobile operator.</li>
-            <!-- TODO: add 1-2 concrete achievements from your LinkedIn -->
+            <li>Delivered internal and external USSD services and full-stack applications for multiple business units.</li>
+            <li>Automated deployment pipelines and introduced controlled release cycles, reducing unplanned downtime.</li>
+            <li>Handled performance tuning, log analysis and issue resolution in production environments.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="job">
+        <div class="when">Dec 2023 – Apr 2024</div>
+        <div>
+          <h3>Assistant DevOps Engineer</h3>
+          <p class="org">Vodafone PNG, Consumer Applications &amp; Value-Added Services</p>
+          <ul>
+            <li>Supported development, monitoring and maintenance of consumer application systems toward 99.9%+ availability targets.</li>
+            <li>Assisted with USSD logic development and integration testing for third-party and financial service partners.</li>
+            <li>Took part in incident response, root-cause analysis and vendor coordination.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="job">
+        <div class="when">Nov 2022 – Dec 2023</div>
+        <div>
+          <h3>Graduate Engineer</h3>
+          <p class="org">Vodafone PNG, Value-Added Services &amp; Consumer Applications</p>
+          <ul>
+            <li>Built internal productivity tools that cut manual reporting workloads by up to 50% in key departments.</li>
+            <li>Supported integration, routing and interoperability checks across VAS and consumer platforms.</li>
+            <li>Provided application training, onboarding and user support across functional units.</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section id="projects">
-      <h2>Projects</h2>
+    <section id="key-projects">
+      <h2>Key projects</h2>
       <div class="projects">
+        <article class="card feature">
+          <span class="date">May 2026 – Present</span>
+          <h3>NASFUND Digital Platform Portals</h3>
+          <p>Leading design and delivery of a multi-tenant Laravel platform with queues and domain events, Next.js front-end components, and deployment on AWS ECS Fargate.</p>
+          <div class="tags">Laravel · Next.js · AWS ECS Fargate</div>
+        </article>
         <article class="card">
+          <span class="date">May – Oct 2025</span>
+          <h3>Roadshow Agents Attendance Tracking</h3>
+          <p>Mobile app, backend APIs and admin portal for Vodafone PNG, with geo-fenced check-in points, automatic checkout and nationwide scale.</p>
+          <div class="tags">Laravel · Mobile · Geo-fencing</div>
+        </article>
+        <article class="card">
+          <span class="date">May – Oct 2025</span>
+          <h3>Transport Management System Backend</h3>
+          <p>Rebuilt the core and APIs with queue-based processing, scheduled licence and expiry tracking, and real-time SMS and email notifications.</p>
+          <div class="tags">Laravel · Queues · Notifications</div>
+        </article>
+        <article class="card">
+          <span class="date">Apr – Jul 2024</span>
+          <h3>NCSL Mobile Banking USSD Service</h3>
+          <p>Developed and launched a USSD banking platform fully integrated with NCSL systems, with ongoing third-level support.</p>
+          <div class="tags">USSD · Fintech integration</div>
+        </article>
+        <article class="card">
+          <span class="date">Feb – Mar 2024</span>
+          <h3>Maintenance &amp; Operations Reporting App</h3>
+          <p>Led full-stack development of a technician field reporting app with real-time API synchronisation.</p>
+          <div class="tags">Mobile · APIs</div>
+        </article>
+        <article class="card">
+          <span class="date">Sep – Dec 2023</span>
+          <h3>CDR Monitoring / Search Warrant Portal</h3>
+          <p>Laravel monitoring system that streamlined CDR compliance workflows and reduced report generation effort.</p>
+          <div class="tags">Laravel · Compliance</div>
+        </article>
+        <article class="card">
+          <span class="date">Jul – Oct 2023</span>
+          <h3>Call Centre Shift Scheduling</h3>
+          <p>Shift algorithms, APIs and UI that automate call centre staff scheduling and management.</p>
+          <div class="tags">Scheduling · APIs</div>
+        </article>
+        <article class="card">
+          <span class="date">Aug – Sep 2023</span>
+          <h3>Customer Empowerment Portal</h3>
+          <p>React.js and Express.js app connected to billing systems, helping care agents respond and resolve issues faster.</p>
+          <div class="tags">React · Express.js</div>
+        </article>
+        <article class="card">
+          <span class="date">Jun – Aug 2023</span>
+          <h3>Transport Request System Web UI</h3>
+          <p>Optimised React and Material UI interface for internal fleet transport requests.</p>
+          <div class="tags">React · Material UI</div>
+        </article>
+      </div>
+    </section>
+
+    <section id="open-source">
+      <h2>Open source</h2>
+      <div class="projects">
+        <article class="card feature">
           <h3>Laravel Anvil</h3>
-          <p>Open-source Laravel package by Zuqongtech.</p><!-- TODO: one-line description -->
-          <div class="tags">PHP · Laravel · Open source</div>
-          <a href="https://github.com/gideonzozingao">View on GitHub</a>
+          <p>Introspects a live database and generates a complete Laravel scaffold: models, services, repositories, an OpenAPI 3.1 specification and a full web CRUD front end.</p>
+          <div class="tags">PHP · Laravel · Code generation</div>
+          <a href="https://github.com/gideonzozingao/laravel-anvil">View on GitHub</a>
         </article>
-        <article class="card">
+        <article class="card feature">
           <h3>Laravel Kronos</h3>
-          <p>Open-source Laravel package by Zuqongtech.</p><!-- TODO: one-line description -->
-          <div class="tags">PHP · Laravel · Open source</div>
-          <a href="https://github.com/gideonzozingao">View on GitHub</a>
+          <p>Reactive, DAG-based workflow orchestration engine with a rule engine, distributed Redis locking and a Filament admin UI.</p>
+          <div class="tags">PHP · Laravel · Redis · Filament</div>
+          <a href="https://github.com/gideonzozingao/laravel-kronos">View on GitHub</a>
         </article>
+      </div>
+
+      <h3 class="sub">Independent work</h3>
+      <div class="projects">
         <article class="card">
           <h3>KainWork</h3>
           <p>A skills and services marketplace for Papua New Guinea.</p>
@@ -191,35 +296,50 @@ footer{color:var(--muted);font-size:14px}
           <p>Ledger, money handling, reservations, idempotency, flows and webhooks for financial systems.</p>
           <div class="tags">Laravel · Fintech</div>
         </article>
-        <article class="card">
-          <h3>Onzaec Blogs CMS</h3>
-          <p>Content management system for blogs, in active development.</p>
-          <div class="tags">CMS · In development</div>
-        </article>
       </div>
     </section>
 
     <section id="skills">
       <h2>Skills</h2>
       <div class="skills">
-        <div><h3>Backend</h3><ul><li class="core">Laravel</li><li class="core">PHP</li><li>NestJS</li><li>PostgreSQL</li><li>Python</li></ul></div>
-        <div><h3>Frontend and mobile</h3><ul><li>React</li><li>Next.js</li><li>React Native</li><li>WordPress</li></ul></div>
-        <div><h3>Infrastructure</h3><ul><li>AWS</li><li>Docker</li><li>CI/CD</li></ul></div>
-        <div><h3>Leadership</h3><ul><li>Team leadership</li><li>Architecture</li><li>DevSecOps governance</li></ul></div>
+        <div><h3>Languages</h3><ul><li class="core">PHP</li><li class="core">Java</li><li>JavaScript</li><li>SQL</li><li>Python</li></ul></div>
+        <div><h3>Frameworks</h3><ul><li class="core">Laravel</li><li class="core">Symfony</li><li class="core">Spring Boot</li><li>SpiralPHP</li><li>Livewire</li><li>Express.js</li><li>Nest.js</li></ul></div>
+        <div><h3>Front end</h3><ul><li>React.js</li><li>Next.js</li><li>Tailwind CSS</li><li>Alpine.js</li><li>jQuery</li></ul></div>
+        <div><h3>Databases</h3><ul><li>MySQL</li><li>PostgreSQL</li><li>MSSQL</li></ul></div>
+        <div><h3>Cloud and DevOps</h3><ul><li class="core">AWS ECS/Fargate</li><li>Docker</li><li>CI/CD</li><li>Git/GitHub</li><li>Linux (Ubuntu)</li><li>Nginx</li><li>Supervisor</li><li>RabbitMQ</li><li>Redis</li></ul></div>
+        <div><h3>Architecture and leadership</h3><ul><li>System architecture</li><li>Multi-tenant architecture</li><li>Microservices</li><li>API development</li><li>Authentication (LDAP, API security)</li><li>Enterprise integrations</li><li>Agile leadership</li></ul></div>
       </div>
     </section>
 
     <section id="education">
       <h2>Education</h2>
       <div class="job">
-        <div class="when">Dates here</div>
-        <div><h3>Mathematics and Computer Science</h3><p class="org">University of Papua New Guinea</p></div>
+        <div class="when">2014 – 2017</div>
+        <div><h3>Bachelor of Science, Mathematics &amp; Computer Science</h3><p class="org">University of Papua New Guinea</p></div>
+      </div>
+      <div class="job">
+        <div class="when">Jan – Apr 2021</div>
+        <div><h3>Certificate in Software Development</h3><p class="org">Pacifica Prime Bootcamp, Switch Maven</p></div>
+      </div>
+      <div class="job">
+        <div class="when">2009 – 2013</div>
+        <div><h3>Secondary School Certificate</h3><p class="org">Bumayong Lutheran Secondary School</p></div>
+      </div>
+
+      <h3 class="sub">Certifications</h3>
+      <div class="job">
+        <div class="when">Oct 2024</div>
+        <div><h3>Agile Software Development</h3><p class="org">LinkedIn Learning</p></div>
+      </div>
+      <div class="job">
+        <div class="when">Nov 2023</div>
+        <div><h3>Software Project Management Foundations</h3><p class="org">LinkedIn Learning, PMI Registered Education Provider</p></div>
       </div>
     </section>
 
     <section id="contact" class="contact">
       <h2>Contact</h2>
-      <p>For Laravel consulting through Zuqongtech, or to talk about engineering in PNG, reach me on <a href="https://www.linkedin.com/in/gideon-zozingao-83aa511a6/">LinkedIn</a> or <a href="mailto:you@example.com">email</a>.</p>
+      <p>To talk about digital platforms, Laravel architecture or engineering in Papua New Guinea, email <a href="mailto:gideongzozingao@gmail.com">gideongzozingao@gmail.com</a> or connect on <a href="https://www.linkedin.com/in/gideon-zozingao-83aa511a6/">LinkedIn</a>.</p>
     </section>
 
     <footer>© <span id="yr"></span> Gideon Zozingao</footer>
